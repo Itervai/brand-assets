@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+__MACOSX/
+*.swp
+
+# OS / editor cruft
+Thumbs.db
+*.bak
+*.tmp
+*~
+
+# Local environment files
+.env
+.env.local
+
+# Node / build artifacts (defensive — none expected)
+node_modules/
+dist/
+build/
+.next/
+
+# Personal scratch / WIP
+scratch/
+
+# Don't commit unzipped duplicates of any zip bundles
+*.zip.bak
